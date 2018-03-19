@@ -1,11 +1,11 @@
 # Obsah
 
-* Úvod
-* Obecný popis
-* Funkce systému
-* Požadavky na vnějši rozhraní
-* Další parametrické (mimofunkční) požadavky
-* Ostatní požadavky
+* [Úvod](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF---verze-1.0#1-%C3%9Avod)
+* [Obecný popis](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#2-obecn%C3%BD-popis)
+* [Funkce systému](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#3-funkce-syst%C3%A9mu)
+* [Požadavky na vnějši rozhraní](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
+* [Další parametrické (mimofunkční) požadavky](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-požadavků-1.0#5-dal%C5%A1%C3%AD-parametrick%C3%A9-mimofunk%C4%8Dn%C3%AD-po%C5%BEadavky)
+* [Ostatní požadavky](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#6-ostatn%C3%AD-po%C5%BEadavky)
 
 **Verze dokumentu 1.0**
 
