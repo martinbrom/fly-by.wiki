@@ -1,15 +1,15 @@
 # Obsah
 
-* [Úvod](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF---verze-1.0#1-%C3%9Avod)
-* [Obecný popis](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#2-obecn%C3%BD-popis)
-* [Funkce systému](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#3-funkce-syst%C3%A9mu)
-* [Požadavky na vnějši rozhraní](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#4-po%C5%BEadavky-na-vn%C4%9Bj%C5%A1%C3%AD-rozhran%C3%AD)
-* [Další parametrické (mimofunkční) požadavky](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-požadavků-1.0#5-dal%C5%A1%C3%AD-parametrick%C3%A9-mimofunk%C4%8Dn%C3%AD-po%C5%BEadavky)
-* [Ostatní požadavky](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.0#6-ostatn%C3%AD-po%C5%BEadavky)
+* [Úvod](#uvod)
+* [Obecný popis](#obecny-popis)
+* [Funkce systému](#funkce-systemu)
+* [Požadavky na vnějši rozhraní](#vnejsi-pozadavky)
+* [Další parametrické (mimofunkční) požadavky](#dalsi-pozadavky)
+* [Ostatní požadavky](#ostatni-pozadavky)
 
 **Verze dokumentu 1.0**
 
-# 1. Úvod
+# <a name="uvod"></a>1. Úvod
 ## 1.1 Předmět specifikace
 Předmětem specifikace je nový systém pro plánování vyhlídkových letů. Tato aplikace bude využívat Leaflet mapy a Laravel pro webovou aplikaci, pomocí níž se budou trasy letů vytvářet.
 Aplikace bude sloužit pro společnost provozujcí vyhlídkové lety. Dále bude možno vybírat z množství letišť a letadel.
@@ -29,7 +29,7 @@ Naším úkolem je vytvořit backend i frontend k webové aplikaci umožňujíc�
 Leaflet mapy: [http://leafletjs.com/](http://leafletjs.com/)
 Laravel: [https://laravel.com/](https://laravel.com/)
 
-# 2. Obecný popis
+# <a name="obecny-popis"></a>2. Obecný popis
 ## 2.1 Kontext systému
 Jedná se o nový systém. Již existuje aplikace s podobnou funkčností, ta však primárně
 slouží pilotům a ne koncovým zákazníkům. Naše aplikace bude uživatelsky přivětivější.
@@ -69,7 +69,7 @@ Nezávislost na operačním systému je zajištěna tím, že se jedná o webovo
 * PHP rozšíření OpenSSL, PDO, Mbstring, Tokenizer a XML
 * MySQL verze >= 5.6
 
-# 3. Funkce systému
+# <a name="funkce-systemu"></a>3. Funkce systému
 ## 3.1 Plánování trasy letu
 ### 3.1.1 Popis a priorita
 Jedná se o hlavní část aplikace, která bude využívána zákazníky. Priorita VYSOKÁ
@@ -108,7 +108,7 @@ Majitel bude mít možnost spravovat letadla, letiště a objednávky.
 * POŽADAVEK-2:	potvrzování objednávek
 * POŽADAVEK-3:	tvorba předdefinovaných tras
 
-# 4. Požadavky na vnější rozhraní
+# <a name="vnejsi-pozadavky"></a>4. Požadavky na vnější rozhraní
 ## 4.1 Uživatelská rozhraní
 Požadavky na uživatelská rozhraní:
 * responzivní a moderní design
@@ -127,7 +127,7 @@ Požadavky na uživatelská rozhraní:
 * HTTP
 * kupón vyhlídkového letu ve formátu .pdf
 
-# 5. Další parametrické (mimofunkční) požadavky
+# <a name="dalsi-pozadavky"></a>5. Další parametrické (mimofunkční) požadavky
 ## 5.1 Výkonnostní požadavky
 * Zatím neomezeno.
 
@@ -138,7 +138,7 @@ Požadavky na uživatelská rozhraní:
 * snadné použití
 * robustnost aplikace, tj. odolnost vůči nevalidním vstupům
 
-# 6. Ostatní požadavky
+# <a name="ostatni-pozadavky"></a>6. Ostatní požadavky
 ## Dodatek A: Slovníček
 * XSS: Cross site scripting je útok, pří kterém útočník díky neošetřeným vstupům podstrčí na stránku vlastní kód
 * SQL injection: Útok při neošetřené komunikaci s databází. Útočník může neopravněně manipulovat s daty.
