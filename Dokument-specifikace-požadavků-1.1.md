@@ -7,7 +7,7 @@
 * [Další parametrické (mimofunkční) požadavky](#dalsi-pozadavky)
 * [Ostatní požadavky](#ostatni-pozadavky)
 
-**Verze dokumentu 1.0**
+**Verze dokumentu 1.1**
 
 # <a name="uvod"></a>1. Úvod
 ## 1.1 Předmět specifikace
@@ -78,11 +78,12 @@ Jedná se o hlavní část aplikace, která bude využívána zákazníky. Prior
 Uživatel bude moci nastavit body trasy, po vytvoření se uživateli zobrazí informace o zvolené trase; pokud bude trasa kolidovat s neletovými zónami, uživatel bude vyzván k přeplánování trasy.
 
 ### 3.1.3 Funkční požadavky
-* POŽADAVEK-1:	braní neletových zón v potaz
+* POŽADAVEK-1:	braní neletových zón v potaz, tj. jasné znázornění na mapě, nemožnost uživatele vytvořit trasu skrze neletovou zónu
 * POŽADAVEK-2:	zadávání bodů trasy nad mapou
 * POŽADAVEK-3:	možný výběr z předdefinovaných tras
-* POŽADAVEK-4:	výběr letadel, letišť
-* POŽADAVEK-5:	zobrazení ceny, doby, délky letu
+* POŽADAVEK-4:	možný výběr typu letadel na konkrétním letišti
+* POŽADAVEK-5:	možnost přeletu letadel z domácího na startovní letiště
+* POŽADAVEK-6:	zobrazení ceny, doby, délky letu v závislosti na trase a typu letadla
 
 ## 3.2 Tvorba objednávek
 ### 3.2.1 Popis a priorita
@@ -104,9 +105,10 @@ Tato část aplikace bude využívána majitelem. Slouží k správě a definov�
 Majitel bude mít možnost spravovat letadla, letiště a objednávky.
 
 ### 3.3.3 Funkční požadavky
-* POŽADAVEK-1:	správa letadel, letišť
+* POŽADAVEK-1:	správa letadel, letišť (přidání, odstranění, editace)
 * POŽADAVEK-2:	potvrzování objednávek
 * POŽADAVEK-3:	tvorba předdefinovaných tras
+* POŽADAVEK-4:	nutnost přihlášení pomocí uživatelského jména a hesla
 
 # <a name="vnejsi-pozadavky"></a>4. Požadavky na vnější rozhraní
 ## 4.1 Uživatelská rozhraní
