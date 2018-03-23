@@ -12,7 +12,7 @@
 
 ## Dokument specifikace požadavků
 
-* verze 1.0
+* verze 1.1
 
 ## Frontend návrh
 
