@@ -12,12 +12,8 @@
 
 ## Dokument specifikace požadavků
 
-* verze 1.1
+* [verze 1.1](https://github.com/martinbrom/fly-by/wiki/Dokument-specifikace-po%C5%BEadavk%C5%AF-1.1)
 
-## Frontend návrh
+## Návrh
 
-* WIP
-
-## Backend návrh
-
-* WIP
+* [Objektový návrh](https://github.com/martinbrom/fly-by/blob/master/doc/Objektovy_navrh.pdf)
