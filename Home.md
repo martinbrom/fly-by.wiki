@@ -16,3 +16,6 @@
 
 ## Návrhy
 * [Objektový návrh](https://github.com/martinbrom/fly-by/blob/master/doc/Objektovy_navrh.pdf)
+
+## Užitečné odkazy
+* [JSON formát trasy](https://github.com/martinbrom/fly-by/wiki/JSON-form%C3%A1t-trasy)
