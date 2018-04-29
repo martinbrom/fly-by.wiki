@@ -13,6 +13,7 @@
 
 ## Návrhy
 * [Objektový návrh](https://github.com/martinbrom/fly-by/blob/master/doc/Objektovy_navrh.pdf)
+* [Plán testování](https://github.com/martinbrom/fly-by/wiki/N%C3%A1vrh-zp%C5%AFsobu-testov%C3%A1n%C3%AD-a-typ%C5%AF-test%C5%AF-1.1)
 
 ## Užitečné odkazy
 * [Týdenní plány](https://github.com/martinbrom/fly-by/wiki/T%C3%BDdenn%C3%AD-pl%C3%A1ny)
