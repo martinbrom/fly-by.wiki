@@ -30,8 +30,10 @@ Model představuje typ letadla v aplikaci, nikoliv jednotlivá letadla na letiš
 
 ***
 ## AircraftAirport
-
-
+### Obecný popis
+### Atributy
+### Relace
+### Užitečné informace
 ***
 ## AircraftImage
 
