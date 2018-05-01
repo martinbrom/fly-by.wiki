@@ -13,7 +13,9 @@
 ## Užitečné informace
 Každý model od základu v Laravelu dědí funkčnost od ```Illuminate\Database\Eloquent\Model```.
 V aplikaci se však mezi Laravel modelem a modelovou vrstvou nachází ještě abstraktní třída ```App\BaseModel```.
-Tato třída umožnuje všem modelům využívat validaci pomocí ```Watson\Validating\ValidatingTrait``` a získat modely vytvořené za posledních X hodin pomocí query scope ```scopeNew()```. Interval pro výběr nových modelů je v konstantě ```NEW_INTERVAL```.
+Tato třída umožnuje všem modelům využívat validaci pomocí ```Watson\Validating\ValidatingTrait``` a získat modely
+vytvořené za posledních X hodin pomocí query scope ```scopeNew()```. Interval v hodinách
+pro výběr nových modelů je uložen v konstantě ```NEW_INTERVAL```.
 
 ***
 ## Aircraft
@@ -21,10 +23,10 @@ Tato třída umožnuje všem modelům využívat validaci pomocí ```Watson\Vali
 Model představuje typ letadla v aplikaci, nikoliv jednotlivá letadla na letišti. 
 
 ### Atributy
-* ```name``` - Název letadla, např. Antonov An-2
-* ```range``` - Dolet letadla v celých km
-* ```speed``` - Rychlost letadla v km/h
-* ```cost``` - Cena na provoz letadla v Kč na km
+* ```name``` - název letadla, např. Antonov An-2
+* ```range``` - dolet letadla v celých km
+* ```speed``` - rychlost letadla v km/h
+* ```cost``` - cena na provoz letadla v Kč na km
 
 ### Relace
 * AircraftAirport - všechna letadla tohoto typu, nevyužívá se
@@ -58,11 +60,11 @@ Neobsahuje
 Model představuje obrázek typu letadla.
 
 ### Atributy
-* ```path``` - Unikátní cesta, kde je obrázek uložen
-* ```description``` - Popis obrázku
+* ```path``` - unikátní cesta, kde je obrázek uložen
+* ```description``` - popis obrázku
 
 ### Relace
-* Aircraft - ```aircrafts()``` - Všechny typy letadel s tímto obrázkem
+* Aircraft - ```aircrafts()``` - všechny typy letadel s tímto obrázkem
 
 ### Užitečné informace
 * Metoda ```saveFromRequest``` ukládá obrázky do složky ```storage/app/public/aircraft-images```. Pro správnou funkci je nutné mít složku ```storage/app/public``` propojenou se složkou ```public/storage```. Toho lze dosáhnout příkazem ```php artisan storage:link```.
@@ -73,9 +75,9 @@ Model představuje obrázek typu letadla.
 Model představuje instanci letiště.
 
 ### Atributy
-* ```name``` - Název letiště
-* ```lat``` - Zeměpisná šířka letiště
-* ```lon``` - Zeměpisná délka letiště
+* ```name``` - název letiště
+* ```lat``` - zeměpisná šířka letiště
+* ```lon``` - zeměpisná délka letiště
 * ```code``` - ICAO kód letiště
 
 ### Relace
@@ -86,13 +88,39 @@ Model představuje instanci letiště.
 
 ### Užitečné informace
 * Validace souřadnic využívá stejný regex jako validační pravidlo [[RouteJson|JSON formát trasy]].
+* Model využívá ```SoftDeletes```.
 
 ***
 ## Order
 ### Obecný popis
+Model představuje instanci objednávky.
+
 ### Atributy
+* ```price``` - celková cena objednávky 
+* ```flight_price``` - cena za let
+* ```transport_price``` - cena za přesun letadla na startovní a zpět z přistávacího letiště 
+* ```duration``` - doba trvání letu
+* ```code``` - unikátní 32 znaků dlouhý kód objednávky
+* ```email``` - email objednávajícího
+* ```user_note``` - poznámka objednávajícího
+* ```admin_note``` - poznámka majitele
+* ```confirmed_at``` - datum potvrzení objednávky
+* ```completed_at``` - datum dokončení objednávky (let proběhl)
+
 ### Relace
+* AircraftAirport - ```aircraftAirport()``` - příslušné letadlo
+* Route - ```route()``` - trasa letu
+
 ### Užitečné informace
+* Model využívá ```SoftDeletes```.
+* V případě pokusu o označení nepotvrzené objednávky za dokončenou bude akce zamítnuta.
+* Při vytvoření objednávky ```App\Events\OrderCreated``` bude jak objednávajícímu, tak
+majiteli odeslán email o vytvoření nové objednávky.
+* Při potvrzení objednávky ```App\Events\OrderConfirmed``` bude objednávajícímu odeslán potvrzovací email uživateli.
+Potvrzení objednávky změnou atributu ```order_confirmed``` event nespustí.
+* Při odstranění nepotvrzené nebo nedokončené objednávky ```App\Events\OrderDeleted```
+bude objednávajícímu odeslán email o zrušení objednávky. Změna atributu ```deleted_at```
+nebo odstranění dokončené objednávky event nespustí.
 
 ***
 ## Route
