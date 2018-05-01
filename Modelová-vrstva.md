@@ -85,7 +85,7 @@ Model představuje instanci letiště.
 * Route - všechny trasy končící na tomto letišti, nevyužívá se
 
 ### Užitečné informace
-* Validace souřadnic využívá stejný regex jako validační pravidlo [RouteJson](https://github.com/martinbrom/fly-by/wiki/JSON-form%C3%A1t-trasy).
+* Validace souřadnic využívá stejný regex jako validační pravidlo [[RouteJson|JSON formát trasy]].
 
 ***
 ## Order
