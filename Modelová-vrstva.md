@@ -24,17 +24,16 @@ Model představuje typ letadla v aplikaci, nikoliv jednotlivá letadla na letiš
 * ```name``` - Název letadla, např. Antonov An-2
 * ```range``` - Dolet letadla v celých km
 * ```speed``` - Rychlost letadla v km/h
-* ```cost``` - Cena na provoz letadla v Českých korunách na km
+* ```cost``` - Cena na provoz letadla v Kč na km
 
 ### Relace
-* AircraftAirport - nevyužívá se
+* AircraftAirport - všechna letadla tohoto typu, nevyužívá se
 * Airport - ```airports()``` - všechna letiště, na kterých se tento typ letadla nachází
 * AircraftImage - ```image()``` - letadlu přislušící obrázek
 
 ### Užitečné informace
 * Model využívá ```SoftDeletes```.
 * Metoda ```getDurationForDistance``` vrací čas v sekundách.
-
 
 ***
 ## AircraftAirport
@@ -55,12 +54,49 @@ Neobsahuje
 
 ***
 ## AircraftImage
+### Obecný popis
+Model představuje obrázek typu letadla.
+
+### Atributy
+* ```path``` - Unikátní cesta, kde je obrázek uložen
+* ```description``` - Popis obrázku
+
+### Relace
+* Aircraft - ```aircrafts()``` - Všechny typy letadel s tímto obrázkem
+
+### Užitečné informace
+* Metoda ```saveFromRequest``` ukládá obrázky do složky ```storage/app/public/aircraft-images```. Pro správnou funkci je nutné mít složku ```storage/app/public``` propojenou se složkou ```public/storage```. Toho lze dosáhnout příkazem ```php artisan storage:link```.
 
 ***
 ## Airport
+### Obecný popis
+Model představuje instanci letiště.
+
+### Atributy
+* ```name``` - Název letiště
+* ```lat``` - Zeměpisná šířka letiště
+* ```lon``` - Zeměpisná délka letiště
+* ```code``` - ICAO kód letiště
+
+### Relace
+* Aircraft - ```aircrafts()``` - všechny typy letadel, které se na tomto letišti nacházejí
+* AircraftAirport - všechna letadla na tomto letišti, nevyužívá se
+* Route - startovní letiště trasy, nevyužívá se
+* Route - přistávací letiště trasy, nevyužívá se
+
+### Užitečné informace
+* Validace souřadnic využívá stejný regex jako validační pravidlo [RouteJson](https://github.com/martinbrom/fly-by/wiki/JSON-form%C3%A1t-trasy).
 
 ***
 ## Order
+### Obecný popis
+### Atributy
+### Relace
+### Užitečné informace
 
 ***
 ## Route
+### Obecný popis
+### Atributy
+### Relace
+### Užitečné informace
