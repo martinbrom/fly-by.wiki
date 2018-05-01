@@ -81,8 +81,8 @@ Model představuje instanci letiště.
 ### Relace
 * Aircraft - ```aircrafts()``` - všechny typy letadel, které se na tomto letišti nacházejí
 * AircraftAirport - všechna letadla na tomto letišti, nevyužívá se
-* Route - startovní letiště trasy, nevyužívá se
-* Route - přistávací letiště trasy, nevyužívá se
+* Route - všechny trasy startující z tohoto letiště, nevyužívá se
+* Route - všechny trasy končící na tomto letišti, nevyužívá se
 
 ### Užitečné informace
 * Validace souřadnic využívá stejný regex jako validační pravidlo [RouteJson](https://github.com/martinbrom/fly-by/wiki/JSON-form%C3%A1t-trasy).
