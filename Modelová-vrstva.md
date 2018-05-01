@@ -115,7 +115,7 @@ Model představuje instanci objednávky.
 * Model využívá ```SoftDeletes```.
 * V případě pokusu o označení nepotvrzené objednávky za dokončenou bude akce zamítnuta.
 * Při vytvoření objednávky ```App\Events\OrderCreated``` bude jak objednávajícímu, tak
-majiteli odeslán email o vytvoření nové objednávky.
+všem majitelům odeslán email o vytvoření nové objednávky.
 * Při potvrzení objednávky ```App\Events\OrderConfirmed``` bude objednávajícímu odeslán potvrzovací email uživateli.
 Potvrzení objednávky změnou atributu ```order_confirmed``` event nespustí.
 * Při odstranění nepotvrzené nebo nedokončené objednávky ```App\Events\OrderDeleted```
