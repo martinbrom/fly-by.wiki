@@ -5,7 +5,7 @@
 * [Aircraft](#aircraft)
 * [AircraftAirport](#aircraftairport)
 * [AircraftImage](#aircraftimage)
-* [AirportModel](#airport)
+* [Airport](#airport)
 * [Order](#order)
 * [Route](#route)
 
