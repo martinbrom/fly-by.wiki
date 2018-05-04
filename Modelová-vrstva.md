@@ -125,6 +125,19 @@ nebo odstranění dokončené objednávky event nespustí.
 ***
 ## Route
 ### Obecný popis
+Model představuje instanci obsahující informace o naplánované trase.
+
 ### Atributy
+* ```distance``` - délka trasy
+* ```route``` - body trasy ve formátu [[RouteJson|JSON formát trasy]]
+* ```is_predefined``` - boolean, zda-li se jedná o předdefinovanou trasu
+
 ### Relace
+* Airport - ```airportFrom()``` - startovní letiště
+* Airport - ```airportTo()``` - přistávací letiště
+* Order - ```orders()``` - všechny objednávky na této trase
+
 ### Užitečné informace
+* Pokud vytvářený model neobsahuje v parametrech použitých v konstruktoru položku ```is_predefined```, je tento argument automaticky nastaven na ```false```.
+* Model sám automaticky parsuje hodnoty atributu ```is_predefined``` na ```boolean``` a hodnotu atributu ```route``` z ```JSON``` na ```array```.
+* Délka trasy je vždy přepočítána při ukládání modelu: ```Route::saving```. Celková délka je vypočítána jako délka trasy sečtená se vzdálenosti ze startovního letiště do prvního bodu trasy a z posledního bodu trasy na přistávací letiště.
