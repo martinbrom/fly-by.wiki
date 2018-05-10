@@ -9,6 +9,10 @@
   * [Route](#route)
   * [Static](#static)
 * [Běžné kontrolery](#běžné-kontrolery)
+  * [Airport](#airport-1)
+  * [Order](#order-1)
+  * [Route](#route-1)
+  * [Static](#static-1)
 
 ***
 ## Obecné informace
@@ -76,3 +80,17 @@
 
 ***
 ## Běžné kontrolery
+### Airport
+* ```index()``` - všechna letiště
+* ```aircrafts()``` - všechna letadla na letišti
+
+### Order
+* ```show()``` - zobrazení informací o objednávce
+* ```store()``` - vytvoření objednávky
+
+### Route
+* ```index()``` - všechny předdefinované trasy
+
+### Static
+* ```index()``` - úvodní stránka aplikace
+* ```map()``` - stránka s mapou
