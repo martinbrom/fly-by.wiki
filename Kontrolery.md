@@ -87,6 +87,7 @@
 ### Order
 * ```show()``` - zobrazení informací o objednávce
 * ```store()``` - vytvoření objednávky
+* ```downloadCoupon()``` - stáhne PDF kupon objednávky
 
 ### Route
 * ```index()``` - všechny předdefinované trasy
