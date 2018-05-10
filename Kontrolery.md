@@ -1,8 +1,14 @@
 # Kontrolery
 ## Navigace
-* [Obecné informace](Obecné-informace)
-* [Admin kontrolery](Admin-kontrolery)
-* [Běžné kontrolery](Běžné-kontrolery)
+* [Obecné informace](#obecné-informace)
+* [Admin kontrolery](#admin-kontrolery)
+  * [AircraftAirport](#aircraftairport)
+  * [Aircraft](#aircraft)
+  * [Airport](#airport)
+  * [Order](#order)
+  * [Route](#route)
+  * [Static](#static)
+* [Běžné kontrolery](#běžné-kontrolery)
 
 ***
 ## Obecné informace
@@ -55,18 +61,18 @@
 * ```confirmAll()``` - potvrzení všech objednávek
 
 ### Route
-* ```index()``` - 
-* ```indexCommon()``` - 
-* ```show()``` - 
-* ```showCommon()``` - 
-* ```edit()``` - 
-* ```update()``` - 
-* ```create()``` - 
-* ```store()``` - 
-* ```destroy()``` - 
+* ```index()``` - seznam všech předdefinovaných tras
+* ```indexCommon()``` - seznam všech běžných tras
+* ```show()``` - zobrazení informací o předdefinované trase
+* ```showCommon()``` - zobrazení informací o běžné trase
+* ```edit()``` - formulář na editaci předdefinované trasy
+* ```update()``` - editace předdefinované trasy
+* ```create()``` - formulář na vytvoření předdefinované trasy
+* ```store()``` - vytvoření předdefinované trasy
+* ```destroy()``` - odstranění předdefinované trasy
 
 ### Static
-* ```index()``` - 
+* ```index()``` - úvodní stránka administrace
 
 ***
 ## Běžné kontrolery
