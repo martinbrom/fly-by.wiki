@@ -18,6 +18,7 @@
 ## Pro vývojáře
 * [[Modelová vrstva|Modelová vrstva]]
 * [[Kontrolery|Kontrolery]]
+* [[Návod k instalaci a nastavení|Návod-k-instalaci]]
 
 ## Užitečné odkazy
 * [[Týdenní plány|Týdenní plány]]
