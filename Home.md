@@ -16,6 +16,7 @@
 ## Návrhy
 * [Objektový návrh](https://github.com/martinbrom/fly-by/blob/master/doc/Objektovy_navrh.pdf)
 * [[Plán testování|Návrh způsobu testování a typů testů 1.1]]
+* [[Sada realizovaných testů|Sada-realizovaných-testů]]
 
 ## Pro vývojáře
 * [[Modelová vrstva|Modelová vrstva]]
