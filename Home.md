@@ -5,6 +5,8 @@
 * Miroslav Krýsl
 * Jaroslav Chejn
 
+[[Kontaktní informace|Kontaktní-informace]]
+
 ## Zadavatel
 * Ing. Kamil Ekštein, Ph.D.
 
